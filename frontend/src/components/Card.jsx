@@ -3,7 +3,7 @@ export default ({data})=>{
     <div style={{border:"2px solid black",borderRadius:"4px",margin:"4px",padding:"4px"} }>
         
         <div>
-            <span style={{fontSize:"20px"}}>Title : </span><span>{data.title}</span>
+            <span style={{fontSize:"20px"}}>Title : </span><span className="doto">{data.title}</span>
         </div>
         <div>
             <span style={{fontSize:"20px"}}>Author : </span><span>{data.authors[0].name}</span>
